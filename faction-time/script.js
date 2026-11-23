@@ -19,6 +19,7 @@ const members = [
   {name:"Donk",    role:"m",  tz:"Australia/Sydney"},
   {name:"Weed",    role:"m",  tz:"Australia/Sydney"},
   {name:"Astro",    role:"m",  tz:"Pacific/Auckland"},
+  {name:"Evander",  role:"m", tz:"America/Los_Angeles"},
   {name:"Braxton",  role:"m", tz:"America/Chicago"},
   {name:"THE WNTFW",   role:"m",  tz:"America/Chicago"},
   {name:"DYC",  role:"m", tz:"America/Toronto"},
