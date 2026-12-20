@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1f5c46">
+  <meta name="description" content="Buku Yasin digital dengan Surah Yasin, surah pendek, tahlil, dan doa.">
+  <title>Buku Yasin Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">يس</span>
+      <div>
+        <strong>Buku Yasin</strong>
+        <small>Digital</small>
+      </div>
+    </div>
+    <nav aria-label="Daftar isi">
+      <p class="nav-label">Daftar isi</p>
+      <div id="tableOfContents"></div>
+    </nav>
+  </aside>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <main class="main-shell">
+    <header class="topbar">
+      <button class="icon-button menu-button" id="menuButton" aria-label="Buka daftar isi" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="reading-tools" aria-label="Pengaturan bacaan">
+        <div class="segmented" aria-label="Ukuran teks Arab">
+          <button class="font-size-button" data-size="small" aria-label="Ukuran kecil">A</button>
+          <button class="font-size-button active" data-size="medium" aria-label="Ukuran sedang">A</button>
+          <button class="font-size-button" data-size="large" aria-label="Ukuran besar">A</button>
+        </div>
+        <button class="icon-button" id="themeButton" aria-label="Ganti tema">
+          <span id="themeIcon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </header>
+
+    <article class="reader" id="reader">
+      <header class="reader-hero">
+        <p class="eyebrow">Pembacaan &amp; Dzikir</p>
+        <h1>Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang</h1>
+      </header>
+      <div id="content" aria-live="polite">
+        <div class="loading"><span></span><p>Memuat bacaan...</p></div>
+      </div>
+    </article>
+  </main>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
