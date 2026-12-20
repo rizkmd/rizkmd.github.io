@@ -178,7 +178,8 @@ button { cursor: pointer; }
 }
 .family-section h2 { margin: 0 0 18px; font: 700 21px "Amiri", serif; }
 .family-dates {
-  width: fit-content;
+  width: 280px;
+  max-width: 100%;
   margin: 12px auto 0;
   color: var(--muted);
   font-size: 14px;
@@ -187,17 +188,23 @@ button { cursor: pointer; }
 }
 .family-dates p {
   display: grid;
-  grid-template-columns: 82px 12px 1fr;
+  grid-template-columns: 92px 12px 176px;
   align-items: center;
   margin: 0;
 }
-.family-dates p span,
+.family-dates p span {
+  text-align: right;
+}
 .family-dates p i,
 .family-dates p b {
   font-style: normal;
   font-weight: 500;
 }
 .family-dates p i { text-align: center; }
+.family-dates p b {
+  text-align: left;
+  white-space: nowrap;
+}
 .family-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; width: 100%; }
 .family-group { min-height: 92px; padding: 14px; border: 1px solid var(--line); border-radius: 6px; background: color-mix(in srgb, var(--paper) 88%, var(--green-100)); text-align: center; }
 .family-group h3 { margin: 0 0 8px; color: var(--green-700); font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; }
