@@ -178,8 +178,7 @@ button { cursor: pointer; }
 }
 .family-section h2 { margin: 0 0 18px; font: 700 21px "Amiri", serif; }
 .family-dates {
-  width: 260px;
-  max-width: 100%;
+  width: fit-content;
   margin: 12px auto 0;
   color: var(--muted);
   font-size: 14px;
@@ -188,13 +187,13 @@ button { cursor: pointer; }
 }
 .family-dates p {
   display: grid;
-  grid-template-columns: 90px 12px 158px;
+  grid-template-columns: 82px 12px 1fr;
   align-items: center;
   column-gap: 0;
   margin: 0;
 }
 .family-dates p span {
-  text-align: right;
+  text-align: left;
 }
 .family-dates p i,
 .family-dates p b {
