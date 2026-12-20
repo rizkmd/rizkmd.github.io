@@ -145,8 +145,27 @@ button { cursor: pointer; }
 .cover-copy { position: relative; z-index: 1; width: 100%; text-align: center; }
 .cover-anniversary { margin: 0 0 8px; color: var(--green-700); font-size: 11px; font-weight: 800; letter-spacing: 2px; }
 .cover-copy h1 { margin: 0; color: var(--ink); font: 700 54px/1 "Amiri", serif; }
-.cover-dates { margin: 12px 0 8px; color: var(--muted); font-size: 14px; }
-.cover-dates span { margin: 0 6px; color: var(--green-700); }
+ .cover-dates {
+  width: fit-content;
+  margin: 12px auto 8px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: left;
+}
+.cover-dates p {
+  display: grid;
+  grid-template-columns: 56px 12px 1fr;
+  align-items: center;
+  margin: 0;
+}
+.cover-dates p span,
+.cover-dates p i,
+.cover-dates p b {
+  font-style: normal;
+  font-weight: 500;
+}
+.cover-dates p i { text-align: center; }
 .cover-memorial { max-width: 440px; margin: 0 auto; color: var(--muted); font-size: 13px; line-height: 1.7; }
 .family-section {
   position: relative;
