@@ -58,12 +58,32 @@ async function fetchSurah(chapter) {
   const translation = payload.data[1].ayahs;
   const latin = payload.data[2].ayahs;
 
-  return arabic.map((ayah, index) => ({
-    number: ayah.numberInSurah,
-    arabic: ayah.text,
-    latin: latin[index]?.text || "",
-    translation: translation[index]?.text || ""
-  }));
+  const basmalahSurahs = [36, 112, 113, 114];
+
+  return arabic.map((ayah, index) => {
+    let arabicText = ayah.text;
+    let latinText = latin[index]?.text || "";
+    let translationText = translation[index]?.text || "";
+
+    if (index === 0 && basmalahSurahs.includes(chapter)) {
+      arabicText = arabicText
+        .replace(/^بِسْمِ\s+ٱللَّهِ\s+ٱلرَّحْمَٰنِ\s+ٱلرَّحِيمِ\s*/u, "")
+        .replace(/^بِسْمِ\s+اللَّهِ\s+الرَّحْمَٰنِ\s+الرَّحِيمِ\s*/u, "")
+        .replace(/^بِسْمِ\s+اللهِ\s+الرحمنِ\s+الرحيمِ\s*/u, "")
+        .trim();
+      latinText = latinText.replace(/^Bismillaahir\s+Rahmaanir\s+Raheem\s*/i, "").trim();
+      translationText = translationText
+        .replace(/^Dengan menyebut nama Allah Yang Maha (?:Pemurah|Pengasih).+?\.\s*/i, "")
+        .trim();
+    }
+
+    return {
+      number: ayah.numberInSurah,
+      arabic: arabicText,
+      latin: latinText,
+      translation: translationText
+    };
+  });
 }
 
 function renderSurah(section, ayahs) {
